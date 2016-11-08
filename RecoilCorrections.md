@@ -1,1 +1,5 @@
-Some comments: ...
+RecoilCorrector.cxx contains two classes: RecoilCorrector and RecoilCorrectorTool.
+
+RecoilCorrectorTool is implemented to be accessible from the SFrame. For each data files, you should add an object from the RecoilCorrector class and a method to call this object.
+
+In this way the code in the main script can be kept shorter.
